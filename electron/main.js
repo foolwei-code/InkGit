@@ -13,6 +13,7 @@ function createWindow() {
     minWidth: 1000,
     minHeight: 600,
     title: 'InkGit',
+    icon: path.join(__dirname, '..', 'build', process.platform === 'win32' ? 'icon.ico' : 'icon.png'),
     backgroundColor: '#1e1f22',
     webPreferences: {
       preload: path.join(__dirname, 'preload.js'),

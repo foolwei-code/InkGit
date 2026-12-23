@@ -25,6 +25,7 @@ InkGit 是一个参考 SourceTree 设计的 Git 图形化管理工具，**核心
 npm install
 npm run dev      # 开发模式（热更新）
 npm start        # 构建前端并启动
+npm run dist     # 打包 Windows 安装包与绿色免安装版 .exe（输出到 release/）
 ```
 
 > 如果 Electron 下载缓慢，可设置镜像：`$env:ELECTRON_MIRROR="https://npmmirror.com/mirrors/electron/"` 后重新 `npm install`。
